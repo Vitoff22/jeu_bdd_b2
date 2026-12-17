@@ -13,9 +13,13 @@ class Joueur:
 	def to_db_score(self):
 		return {"player_name": self.name, "waves": self.waves}
 
+#def recuperer_objets_dispo(db):
+#   recuperer les objets de la base de données
+#   retourner la liste des objets disponibles
+
 #def choisir_un_objet(objets):
 #   si tour 1 fini:
-#		proposer au joueur de choisir un objet parmi les objets disponibles
+#		proposer au joueur de choisir un objet parmi recuprer_objets_dispo
 #   	recuperer les objects dispo
 #		afficher les choix disponibles avec un numéro
 #   	print("Choisissez le numero de l'objet : ")
@@ -23,9 +27,49 @@ class Joueur:
 #   	retourner l'objet choisi
 
 #def ajouter_l_objet(equipe, objet):
-#   pour un membre de l'equipe:
+#   pour un membre de l'equipe en vie:
 #   ajouter l'objet de choisir_un_objet a un membre de l'equipe
 #	ajouter les degats de l'objet à l'attaque du membre de l'equipe
+
+
+# def choix_difficulte():
+#     proposer un niveau de difficulte de 1 à 3
+#     demander au joueur de choisir un niveau de difficulte
+#     vérifier que le choix est entre 1 et 3
+#     retourner le niveau de difficulte choisi
+
+
+# def ajuster_difficulte(monstre, difficulte):
+#     faire une copie du monstre
+#     si difficulte = 1:
+
+#         ajuster les stats du monstre pour le rendre plus facile
+#     si difficulte = 2:
+
+#         ajouter 5 points de vie au monstre
+#     si difficulte = 3:
+
+#         ajouter 10 points de vie au monstre
+#     retourner le monstre ajusté
+
+
+# def ajuster_tous_les_monstres(monstres, difficulte):
+
+#     créer une liste vide pour les monstres ajustés
+
+#     pour chaque monstre dans monstres:
+#         appeler ajuster_difficulte(monstre, difficulte)
+#         ajouter le monstre ajusté à la liste
+
+#     retourner la liste des monstres ajustés
+
+
+# def preparer_difficulte(monstres):
+#     appeler choix_difficulte()
+#     appeler ajuster_tous_les_monstres(monstres, difficulte)
+
+#     retourner la liste des monstres ameliorer
+
 
 
 def creer_joueur(db):
@@ -153,6 +197,8 @@ def monstre_attaque_equipe(monstre, equipe):
 
 def lancer_vague(joueur, equipe, monstre):
 	while est_entite_en_vie(monstre) and est_equipe_en_vie(equipe):
+# 		si le premier tour est terminé:
+#     		appeler gerer_objet(db, equipe)
 		# TODO: Affichage RICH*
 		#afficher la vague actuelle
 		#afficher les stats de l'equipe et des monstres
