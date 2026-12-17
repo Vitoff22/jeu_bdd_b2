@@ -13,6 +13,20 @@ class Joueur:
 	def to_db_score(self):
 		return {"player_name": self.name, "waves": self.waves}
 
+#def choisir_un_objet(objets):
+#   si tour 1 fini:
+#		proposer au joueur de choisir un objet parmi les objets disponibles
+#   	recuperer les objects dispo
+#		afficher les choix disponibles avec un numéro
+#   	print("Choisissez le numero de l'objet : ")
+#   	demander au joueur de choisir un objet
+#   	retourner l'objet choisi
+
+#def ajouter_l_objet(equipe, objet):
+#   pour un membre de l'equipe:
+#   ajouter l'objet de choisir_un_objet a un membre de l'equipe
+#	ajouter les degats de l'objet à l'attaque du membre de l'equipe
+
 
 def creer_joueur(db):
 	nom_joueur = recuperer_nom_valide(db)
@@ -139,7 +153,10 @@ def monstre_attaque_equipe(monstre, equipe):
 
 def lancer_vague(joueur, equipe, monstre):
 	while est_entite_en_vie(monstre) and est_equipe_en_vie(equipe):
-		# TODO: Affichage RICH
+		# TODO: Affichage RICH*
+		#afficher la vague actuelle
+		#afficher les stats de l'equipe et des monstres
+		#afficher la choisir_un_objet si premier tour fini
 		evenements = []
 
 		membres_en_vie = recuperer_membres_en_vie(equipe)
@@ -149,7 +166,7 @@ def lancer_vague(joueur, equipe, monstre):
 
 		afficher_evenements(joueur, evenements)
 
-		# input("")
+		# input("Appuyez sur Entrée pour continuer...")
 
 	return est_equipe_en_vie(equipe)
 

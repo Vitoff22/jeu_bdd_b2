@@ -86,11 +86,11 @@ def afficher_evenements(player, evenements):
 		console.print(titre_tour)
 		console.print(Columns([team, infos, monster]))
 
-		sleep(2)
+		sleep(0.01)
 
 
 def replay():
-	choice = get_valid_choice("Voulez-vous rejouer ?\n1. Oui\n2. Non\nEntrez votre choix: ",
+	choice = get_valid_choice("Voulez-vous rejouer ?",
                            ["1. Oui", "2. Non"], error_message_choice)
 	return choice == 1
 
