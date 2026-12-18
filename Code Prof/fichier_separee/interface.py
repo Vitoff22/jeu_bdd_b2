@@ -152,6 +152,10 @@ def afficher_saves(saves):
 #   afficher les sauvegardes avec le score, la vague et la difficulte
 	print(f"Sauvegardes pour le joueur {player_name}:")
 #   fait une boucle pour afficher les sauvegardes
+	for save in player_saves:
 #       print le score 
+		print(f"Score: {save['score']}")
 #       print la vague
+		print(f"Vague: {save['wave']}")
 # 		print la difficulte
+		print(f"Difficulté: {save['difficulty']}")
