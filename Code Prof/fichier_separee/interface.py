@@ -142,3 +142,8 @@ def afficher_scores(scores):
 	for score in scores:
 		print(f"{score['player_name']} : {score['waves']}")
 	sleep(3)
+
+#def afficher sauvegardes(saves):
+#   demander au joueur son pseudo
+#   recuperer les sauvegardes a partir du nom du joueur dans la collection "saves"
+#   afficher les sauvegardes avec le score, la vague et la difficulte

@@ -40,7 +40,7 @@ class Joueur:
 
 
 # def ajuster_difficulte(monstre, difficulte):
-#     faire une copie du monstre
+#     faire une copie de chaque monstres
 #     si difficulte = 1:
 
 #         ajuster les stats du monstre pour le rendre plus facile
@@ -70,6 +70,15 @@ class Joueur:
 
 #     retourner la liste des monstres ameliorer
 
+#def sauvgarder_partie(db, joueur, equipe):
+#   creer un document de sauvegarde:
+#   	le nom du joueur
+#   	le score du joueur
+#		la vague actuelle du joueur
+#   	les membres de l'equipe avec leurs stats
+#       la difficulte choisie
+#   inserer le document de sauvegarde dans la collection "saves" de la base de données
+#   afficher un message de confirmation de sauvegarde
 
 
 def creer_joueur(db):

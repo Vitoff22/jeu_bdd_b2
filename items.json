@@ -1,0 +1,56 @@
+[{
+  "_id": {
+    "$oid": "6b24ec2db23e003719ca9ab8"
+  },
+  "name": "Serviette basic fit",
+  "atk": 10
+},
+{
+  "_id": {
+    "$oid": "6b24ec2db23e003719ca9ab9"
+  },
+  "name": "Shaker protéiné",
+  "atk": 15
+},
+{
+  "_id": {
+    "$oid": "6b24ec2db23e003719ca9aba"
+  },
+  "name": "Haltère de 20kg",
+  "atk": 12
+},
+{
+  "_id": {
+    "$oid": "6b24ec9bb23e003719ca9abc"
+  },
+  "name": "Ceinture de leste",
+  "atk": 7
+},
+{
+  "_id": {
+    "$oid": "6b24ec9bb23e003719ca9abd"
+  },
+  "name": "Go muscu sous tren",
+  "atk": 15
+},
+{
+  "name": "Gants de muscu",
+  "atk": 5
+},
+{
+  "name": "Barre de développé couché",
+  "atk": 18
+},
+{
+  "name": "Disque de 20 kg",
+  "atk": 10
+},
+{
+  "name": "Corde à sauter",
+  "atk": 6
+},
+{
+  "name": "Bande de résistance",
+  "atk": 8
+}]
+
