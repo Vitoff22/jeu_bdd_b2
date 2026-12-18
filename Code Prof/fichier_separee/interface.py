@@ -7,6 +7,7 @@ from rich.align import Align
 from constantes import TEAM_SIZE
 
 console = Console()
+#rajouter pour la sauvegarde du joueur
 MENU = ["Lancer Jeu", "Afficher LeaderBoard", "Quitter"]
 
 

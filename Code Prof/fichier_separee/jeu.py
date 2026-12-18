@@ -80,6 +80,19 @@ class Joueur:
 #   inserer le document de sauvegarde dans la collection "saves" de la base de données
 #   afficher un message de confirmation de sauvegarde
 
+#def relancer_partie(db):
+#   demander au joueur son pseudo
+#   recuperer les sauvegardes a partir du nom du joueur dans la collection "saves"
+#   si aucune sauvegarde trouvée:
+#       afficher un message d'erreur
+#	et si le joueur a plusieurs sauvegardes:
+#       demander au joueur de choisir une sauvegarde parmi les sauvegardes trouvées
+#   retourner la sauvegarde choisie
+#   sinon:
+#       afficher les sauvegardes avec le score, la vague et la difficulte
+#   retourner la sauvegarde choisie
+
+
 
 def creer_joueur(db):
 	nom_joueur = recuperer_nom_valide(db)
