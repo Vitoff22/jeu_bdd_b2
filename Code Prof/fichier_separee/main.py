@@ -19,8 +19,11 @@ def lancer_processus(choice, db):
 		close_db()
 		print("Fermeture du programme")
 		exit()
+	elif choice == 4:
+		# Ajouter la logique pour afficher les sauvegardes
+		...
+		
 	else:
 		print("Choix invalide")
-
 
 main()

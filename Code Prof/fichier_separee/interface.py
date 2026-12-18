@@ -7,8 +7,7 @@ from rich.align import Align
 from constantes import TEAM_SIZE
 
 console = Console()
-#rajouter pour la sauvegarde du joueur
-MENU = ["Lancer Jeu", "Afficher LeaderBoard", "Quitter"]
+MENU = ["Lancer Jeu", "Afficher LeaderBoard", "Afficher Sauvegardes", "Quitter"]
 
 
 def afficher_score(joueur):
@@ -145,6 +144,14 @@ def afficher_scores(scores):
 	sleep(3)
 
 #def afficher sauvegardes(saves):
+def afficher_saves(saves):
 #   demander au joueur son pseudo
+	player_name = input("Entrez votre nom de joueur: ")
 #   recuperer les sauvegardes a partir du nom du joueur dans la collection "saves"
+	player_saves = [save for save in saves if save['player_name'] == player_name]
 #   afficher les sauvegardes avec le score, la vague et la difficulte
+	print(f"Sauvegardes pour le joueur {player_name}:")
+#   fait une boucle pour afficher les sauvegardes
+#       print le score 
+#       print la vague
+# 		print la difficulte
